@@ -11,7 +11,7 @@ WikiData provides interface to write queries to gather data for anything and fil
 ### Here is an example:
 
 **cats**
-`
+```
 SELECT ?item ?itemLabel 
 
 WHERE 
@@ -23,7 +23,7 @@ WHERE
 
 
 }
-`
+```
 
 ### WikiData API
 
