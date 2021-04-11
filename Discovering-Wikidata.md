@@ -13,20 +13,25 @@ WikiData provides interface to write queries to gather data for anything and fil
 **cats**
 `
 SELECT ?item ?itemLabel 
+
 WHERE 
 {
+
+
   ?item wdt:P31 wd:Q146.
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
+
+
 }
 `
 
-### 
+### WikiData API
 
 Wikidata also provides API to make SparQL queries. I use Java to make a query. Here is an example
-
-`
+```
 SPARQLRepository sparqlRepository = new SPARQLRepository(
         "https://query.wikidata.org/");
+
 RepositoryConnection sparqlConnection = sparqlRepository.getConnection();
 
 
@@ -40,4 +45,4 @@ WHERE
 TupleQuery tupleQuery = sparqlConnection.prepareTupleQuery(
         QueryLanguage.SPARQL, query);
 System.out.println("Result for tupleQuery" + tupleQuery.evaluate());
-`
+```
