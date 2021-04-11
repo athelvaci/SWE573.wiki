@@ -2,3 +2,5 @@
 | ---- | -----------                                   | ----------- | ---------       |
 |   1  | Create a new repository                       | 1           |  0.5            |
 |   1  | Study git as a version system                 | 2           |  1              |
+|   2  | Discover about WikiData                       | 3           |  1              |
+|   1  | Study git as a version system                 | 2           |  1              |
