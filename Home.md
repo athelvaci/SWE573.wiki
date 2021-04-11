@@ -7,3 +7,6 @@ Welcome to the SWE573 wiki!
 [Discovering WikiData](https://github.com/athelvaci/SWE573/wiki/Discovering-Wikidata)
 
 [What is Pubmed?](https://github.com/athelvaci/SWE573/wiki/What-is-Pubmed%3F)
+
+[What is Entrez?](https://github.com/athelvaci/SWE573/wiki/What-is-Entrez%3F)
+
