@@ -5,3 +5,5 @@ Welcome to the SWE573 wiki!
 [Git Cheatsheet](https://github.com/athelvaci/SWE573/wiki/Git-General-Cheatsheet)
 
 [Discovering WikiData](https://github.com/athelvaci/SWE573/wiki/Discovering-Wikidata)
+
+[What is Pubmed?](https://github.com/athelvaci/SWE573/wiki/What-is-Pubmed%3F)
