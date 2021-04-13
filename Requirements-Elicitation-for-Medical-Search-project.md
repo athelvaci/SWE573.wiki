@@ -27,3 +27,4 @@ Requirements:
 |17| Admin shall view tagged articles|
 |18| Admin shall delete tag from article|
 |19| Admin shall be able to see daily active users|
+|20| Admin shall be able to ban usage of a tag(prohibited words)|
