@@ -1,8 +1,9 @@
-| Week | Task                                              | Issue #     | Time spend(hour)|
-| ---- | -----------                                       | ----------- | ---------       |
-|   1  | Create a new repository                           | 1           |  0.5            |
-|   1  | Study git as a version system                     | 2           |  1              |
-|   2  | Discover about WikiData                           | 3           |  1              |
-|   1  | Study git as a version system                     | 2           |  1              |
-|   1  | Search about pubmed and entrez                    | 4,5         |  1              |
+| Week | Task                                                    | Issue #     | Time spend(hour)|
+| ---- | -----------                                             | ----------- | ---------       |
+|   1  | Create a new repository                                 | 1           |  0.5            |
+|   1  | Study git as a version system                           | 2           |  1              |
+|   2  | Discover about WikiData                                 | 3           |  1              |
+|   2  | Study git as a version system                           | 2           |  1              |
+|   2  | Search about pubmed and entrez                          | 4,5         |  1              |
+|   3  | Requirements elicitation for project                    | 6           |  1              |
 
