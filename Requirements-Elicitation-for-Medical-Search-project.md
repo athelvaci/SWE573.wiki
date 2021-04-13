@@ -9,10 +9,21 @@ Requirements:
 | # | Requirement |
 | ----------- | ----------- |
 | 1| User shall register the system with email and password|
-| 2| User shall login to system with email and password        |
-|  | |
-|  | |
-|  | |
-|  | |
-|  | |
-|  | |
+| 2| User shall login to system with email and valid password        |
+| 3| User shall search articles with keywords|
+| 4| User shall filter search results with tags|
+| 5| User shall be able to tag articles|
+| 6| User shall follow other users|
+| 7| User shall be able to change from basic account to premium account|
+| 8| System shall be able to get articles from Pubmed via http request|
+| 9| System shall allow user to upgrade their account from basic to premium|
+|10| System shall allow admin to manage accounts(delete or suspend account)   |
+|11| System shall accessible from web browser|
+|12| System shall allow user to tag articles if user approve his email|
+|13| System shall send email to user for approve their email address|
+|14| System shall be able to request entrez for search |
+|15| System shall send usage statistics to admin everyday |
+|16| Admin shall be able to suspend or activate account|
+|17| Admin shall view tagged articles|
+|18| Admin shall delete tag from article|
+|19| Admin shall be able to see daily active users|
