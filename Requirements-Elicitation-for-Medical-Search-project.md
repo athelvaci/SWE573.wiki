@@ -28,3 +28,19 @@ Requirements:
 |18| Admin shall delete tag from article|
 |19| Admin shall be able to see daily active users|
 |20| Admin shall be able to ban usage of a tag(prohibited words)|
+
+
+# Requirements Elicitation Questions
+
+| # | Question|
+| ----------- | ----------- |
+| 1| Can every user tag article?|
+| 2| How many tag can be added for a article maximum?|
+| 3| Should this application be responsive to mobile?|
+| 4| What Users should see if there is no article with search criteria?Similar contents or not found?|
+| 5| Can users change the tag of other users?|
+| 6| What do you mean by detailed search? Which filter should provide in detailed search?|
+| 7| Can you specify admin role? What admin can do and can't? |
+| 8| Should user verified by email to be able to tag?|
+| 9| Which customers this application aim to access?|
+|10| Which information from pubmed should we allow user to see?|
