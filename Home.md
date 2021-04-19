@@ -12,3 +12,5 @@ Welcome to the SWE573 wiki!
 
 [Requirements Elicitation](https://github.com/athelvaci/SWE573/wiki/Requirements-Elicitation-for-Medical-Search-project)
 
+[Scenarios](https://github.com/athelvaci/SWE573/wiki/Scenarios)
+
