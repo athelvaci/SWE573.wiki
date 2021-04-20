@@ -6,6 +6,8 @@ This project is created for users to search Medical papers via Pubmed with keywo
 
 # Requirements:
 
+[Project Glossary](https://github.com/athelvaci/SWE573/wiki/Project-Glossary)
+
 | # | Requirement |
 | ----------- | ----------- |
 | 1| User shall register the system with email and password|
