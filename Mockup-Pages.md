@@ -8,15 +8,15 @@ Advanced Search Page:
 
 ![Advanced search page](https://github.com/athelvaci/SWE573/blob/main/Advanced%20search.JPG)
 
-Search Page:
+Search Results Page:
 
-![search page](https://github.com/athelvaci/SWE573/blob/main/SearchPage.JPG)
+![Search results page](https://github.com/athelvaci/SWE573/blob/main/results.JPG)
 
-Search Page:
+Article Page:
 
-![search page](https://github.com/athelvaci/SWE573/blob/main/SearchPage.JPG)
+![article page](https://github.com/athelvaci/SWE573/blob/main/ArticlePage.JPG)
 
-Search Page:
+Add Tag Page:
 
-![search page](https://github.com/athelvaci/SWE573/blob/main/SearchPage.JPG)
+![add tag page](https://github.com/athelvaci/SWE573/blob/main/AddTagPage.JPG)
 
