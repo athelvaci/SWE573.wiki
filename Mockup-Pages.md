@@ -2,7 +2,6 @@
 
 ![search page](https://github.com/athelvaci/SWE573/blob/main/SearchPage.JPG)
 
-***
 
 # Advanced Search Page:
 
