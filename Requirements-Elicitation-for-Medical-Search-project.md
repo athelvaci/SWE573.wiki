@@ -1,6 +1,6 @@
 # Project Description
 
-This project is created for users to search Medical papers via Pubmed with keywords. [Pubmed](https://github.com/athelvaci/SWE573/wiki/What-is-Pubmed%3F)is a free resources for medical literatures.
+This project is created for users to search Medical papers via Pubmed with keywords. [Pubmed](https://github.com/athelvaci/SWE573/wiki/What-is-Pubmed%3F) is a free resources for medical literatures.
 
 ***
 
