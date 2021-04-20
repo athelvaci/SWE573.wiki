@@ -6,4 +6,4 @@
 |   2  | Study git as a version system                           | 2           |  1              |
 |   2  | Search about pubmed and entrez                          | 4,5         |  1              |
 |   3  | Requirements elicitation for project                    | 6           |  1              |
-
+|   4  | Create scenarios and design mockup screens              | 8,9         |  4              |
