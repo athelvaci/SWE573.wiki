@@ -14,3 +14,5 @@ Welcome to the SWE573 wiki!
 
 [Scenarios](https://github.com/athelvaci/SWE573/wiki/Scenarios)
 
+[Mockup Pages](https://github.com/athelvaci/SWE573/wiki/Mockup-Pages)
+
