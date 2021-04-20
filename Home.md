@@ -12,6 +12,9 @@ Welcome to the SWE573 wiki!
 
 [What is Entrez?](https://github.com/athelvaci/SWE573/wiki/What-is-Entrez%3F)
 
+
+***
+
 [Project Glossary](https://github.com/athelvaci/SWE573/wiki/Project-Glossary)
 
 [Requirements Elicitation](https://github.com/athelvaci/SWE573/wiki/Requirements-Elicitation-for-Medical-Search-project)
