@@ -8,3 +8,4 @@
 |   4  | Create scenarios and design mockup screens              | 8,9         |  4              |
 |   4  | Create project glossary                                 | 10          |  0.5            |
 |   5  | Create diagrams                                         | 12          |  2              |
+|   6  | Create project plan                                     | 13          |  2              |
