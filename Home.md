@@ -25,4 +25,6 @@ Welcome to the SWE573 wiki!
 
 [Diagrams](https://github.com/athelvaci/SWE573/wiki/Diagrams)
 
+[Project Plan](https://github.com/athelvaci/SWE573/wiki/Project-plan)
+
 
