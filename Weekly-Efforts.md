@@ -8,4 +8,4 @@
 |   3  | Requirements elicitation for project                    | 6           |  1              |
 |   4  | Create scenarios and design mockup screens              | 8,9         |  4              |
 |   4  | Create project glossary                                 | 10          |  0.5            |
-|   5  | Create diagrams                                         | 11          |  1              |
+|   5  | Create diagrams                                         | 12          |  2              |
