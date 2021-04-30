@@ -23,4 +23,6 @@ Welcome to the SWE573 wiki!
 
 [Mockup Pages](https://github.com/athelvaci/SWE573/wiki/Mockup-Pages)
 
+[Diagrams](https://github.com/athelvaci/SWE573/wiki/Diagrams)
+
 
