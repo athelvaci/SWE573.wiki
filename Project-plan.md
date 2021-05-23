@@ -6,5 +6,5 @@
 
 # Project Libre File:
 
-[Pubmed file](https://github.com/athelvaci/SWE573/blob/main/project-plan/swe-573-plan.pod)
+[Project libre file](https://github.com/athelvaci/SWE573/blob/main/project-plan/swe-573-plan.pod)
 
