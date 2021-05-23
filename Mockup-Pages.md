@@ -1,21 +1,21 @@
 # Search Page:
 
-![search page](https://github.com/athelvaci/SWE573/blob/main/SearchPage.JPG)
+![search page](https://github.com/athelvaci/SWE573/blob/main/mockups/SearchPage.JPG)
 
 
 # Advanced Search Page:
 
-![Advanced search page](https://github.com/athelvaci/SWE573/blob/main/Advanced%20search.JPG)
+![Advanced search page](https://github.com/athelvaci/SWE573/blob/main/mockups/Advanced%20search.JPG)
 
 # Search Results Page:
 
-![Search results page](https://github.com/athelvaci/SWE573/blob/main/results.JPG)
+![Search results page](https://github.com/athelvaci/SWE573/blob/main/mockups/results.JPG)
 
 # Article Page:
 
-![article page](https://github.com/athelvaci/SWE573/blob/main/ArticlePage.JPG)
+![article page](https://github.com/athelvaci/SWE573/blob/main/mockups/ArticlePage.JPG)
 
 # Add Tag Page:
 
-![add tag page](https://github.com/athelvaci/SWE573/blob/main/AddTagPage.JPG)
+![add tag page](https://github.com/athelvaci/SWE573/blob/main/mockups/AddTagPage.JPG)
 
